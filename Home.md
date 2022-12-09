@@ -1,0 +1,1 @@
+Welcome to the Tile-Mapper wiki! Here you can find information on using the Tile-Mapper software.
