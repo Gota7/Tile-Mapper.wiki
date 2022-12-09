@@ -9,3 +9,6 @@ To build first clone the repo to your local drive. Open a terminal/command promp
 You must have the .NET 7 runtime installed on your system first (not needed if you have the .NET 7 SDK). You can download it [here](https://dotnet.microsoft.com/en-us/download/dotnet/7.0).
 
 After the runtime is installed, download the release for your distribution [here](https://github.com/Gota7/Tile-Mapper/releases).
+
+# Creating Release Build
+Run `dotnet publish -p:PublishSingleFile=true` in the `Tile-Mapper/src` folder. The folder files are in is `Tile-Mapper/src/bin/net7.0/[Your Distribution]/publish`. Remember to delete the `.pdb` file.
